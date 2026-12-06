@@ -8,7 +8,15 @@ Source videos are on his PC (remote-devices): C:\Users\HP\Videos\Series\<channel
 4. Cuts (if not in state.cuts): silencedetect noise=-32dB:d=0.35 on audio; greedy cut from 0 with target 128 s, choose silence midpoints 100-150 s after previous cut; last part = rest (if rest < 60 s merge into previous part). Save cuts in state.
 5. Render: python3 tools/make_short.py SRC START END "<series name>" <short_no> "<hook>" clips/<key>_<NN> tools/Cairo-Full-800.ttf
    short_no counts every short of the series (الحلقة 1, 2, 3...). Hook: 4-8 words, emotional, Iraqi/Gulf flavour, based on the episode's YouTube title; different for every part; may end with ! or ؟
-   Check the .jpg cover (Read it) and one frame of the mp4.
+   Check one frame of the mp4.
+5b. COVER FROM CHATGPT (Omar's rule: thumbnails are always made in ChatGPT):
+   - Make a reference sheet: 3 frames of the episode stacked (640x1080 jpg) in /home/claude.
+   - Claude in Chrome: new tab https://chatgpt.com/ , wait ~8 s, give input[type=file] elements aria-labels, find "attach input 0" (accept image/*), file_upload the sheet.
+   - Prompt (execCommand insertText into #prompt-textarea, then click "Envoyer"): vertical 9:16 1080x1920 cover for this episode of an Iraqi romantic drama, same characters as the reference frames, a dramatic moment matching the hook, photorealistic, cinematic, darker calm top 25% and bottom 30%, NO text/letters/logos.
+   - Poll until an <img> with naturalWidth > 900 (not the 640x1080 reference) appears; download it with JS (fetch blob -> <a download="cover_<file>.png">) -> lands in C:\Users\HP\Downloads; stage it.
+   - python3 tools/make_cover.py ART "<series name>" <short_no> "<hook>" clips/<file>_cover.jpg tools/Cairo-Full-800.ttf ; Read it to check. Close the ChatGPT tab.
+   - Use clips/<file>_cover.jpg as Instagram cover_url and as TikTok cover (TikTok Studio: click the cover / "Modifier la couverture", tab to upload an image, file_upload the cover jpg (<3.8 MB), save). If the TikTok cover upload fails, keep the default frame and note it.
+   - YouTube Shorts: the API cannot set a custom thumbnail; skip.
 6. git add clips/<file>.mp4/.jpg, commit, push (git -c push.negotiate=true push). URL: https://raw.githubusercontent.com/erraghibomar52-cell/shorts/main/clips/<file>
 7. Windsor (connector ids): instagram account 17841411820557951 action create_video_post {video_url, cover_url, caption, is_ai_generated:true, share_to_feed:true}.
    TikTok: Windsor CANNOT post (TikTok refuses outside URLs). Post with Claude in Chrome (Omar's Chrome is logged in to TikTok):

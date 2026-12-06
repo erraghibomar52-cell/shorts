@@ -1,0 +1,10 @@
+{
+ "series": [
+  {"key":"sheikh","name":"مسلسل الشيخ","channel":"ghumud","tags":["#مسلسل_الشيخ","#شيخ_العشيرة"],"episodes":["20261116 - EeA0KRG41jc","20261117 - 0TJ1U36MaCE","20261119 - OxZ3sCkitTQ","20261120 - 6Wk3mELO5Cw"]},
+  {"key":"qasr","name":"خادمة قصر المليونير","channel":"ghumud","tags":["#خادمة_القصر","#قصر_المليونير"],"episodes":["20261123 - HoFVKIdOolE","20261127 - OSzRTokLEAc","20261128 - OM1DR5Se5DA","20261201 - a9g8VEajJLE","20261202 - J297epoOZfs"]},
+  {"key":"wasi","name":"مسلسل الوصي","channel":"ghumud","tags":["#مسلسل_الوصي","#عروس_الوصية"],"episodes":["20261104 - 6wtJb0LYyxY","20261106 - hTxOVaa7GyI","20261107 - 1GHId4xRQNg","20261109 - aDmqBIY60uI","20261110 - cajK7f8_doI"]},
+  {"key":"thar","name":"عروس الثار","channel":"ghumud","tags":["#عروس_الثار","#الفصلية"],"episodes":["20261027 - I0nsB3wZs2s","20261028 - QWfQK1WkKtM","20261030 - 6CnrfkAN2NM","20261101 - ycHPY9BC-lk"]},
+  {"key":"6months","name":"زواج لمدة 6 شهور","channel":"ghumud","tags":["#زواج_لمدة_6_شهور","#نورة_والملياردير"],"episodes":["20261022 - yQgaBSVCwWw","20261023 - 9YOFkxK3YTY","20261024 - fSt6oB-LA3g"]},
+  {"key":"fasliya","name":"فصلية الشيخ","channel":"ghumud","ongoing":true,"tags":["#فصلية_الشيخ","#شيخ_العشيرة"],"episodes":["20261204 - PCMWka4h9xM","20261205 - 7wcWBhMK7Fk","20261206 - BRCxrV01Wlc"]}
+ ]
+}

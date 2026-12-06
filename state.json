@@ -1,0 +1,14 @@
+{
+ "rotation_next": 1,
+ "series": {
+  "sheikh": {"next_ep_idx": 0, "next_part_idx": 1, "short_no": 2, "cuts": {"20261116 - EeA0KRG41jc": [0, 141.73, 271.8, 400.15, 510]}},
+  "qasr": {"next_ep_idx": 0, "next_part_idx": 0, "short_no": 1, "cuts": {}},
+  "wasi": {"next_ep_idx": 0, "next_part_idx": 0, "short_no": 1, "cuts": {}},
+  "thar": {"next_ep_idx": 0, "next_part_idx": 0, "short_no": 1, "cuts": {}},
+  "6months": {"next_ep_idx": 0, "next_part_idx": 0, "short_no": 1, "cuts": {}},
+  "fasliya": {"next_ep_idx": 0, "next_part_idx": 0, "short_no": 1, "cuts": {}}
+ },
+ "youtube_pending": ["sheikh_01"],
+ "tiktok_pending": ["sheikh_01"],
+ "log": [{"file":"sheikh_01","series":"sheikh","short_no":1,"instagram":"18135880387761651","posted":"2026-12-06T23:05+01:00"}]
+}

@@ -11,10 +11,10 @@ Source videos are on his PC (remote-devices): C:\Users\HP\Videos\Series\<channel
    Check the .jpg cover (Read it) and one frame of the mp4.
 6. git add clips/<file>.mp4/.jpg, commit, push (git -c push.negotiate=true push). URL: https://raw.githubusercontent.com/erraghibomar52-cell/shorts/main/clips/<file>
 7. Windsor (connector ids): instagram account 17841411820557951 action create_video_post {video_url, cover_url, caption, is_ai_generated:true, share_to_feed:true}.
-   tiktok_organic account _000oswg0NI5DSG9URFtQmXekWfuZLQ9zK4Q create_video_post {video_url, caption}.
+   TikTok: Windsor CANNOT post (TikTok refuses GitHub URLs). Instead write the clip, its cover and a caption .txt to Omar's PC with device_commit_files (copy them to /mnt/user-data/outputs first) into C:\Users\HP\Videos\TikTok queue\<file>.mp4/.jpg/.txt, so he can schedule them in TikTok Studio.
    youtube account 161424 upload_video {video_url, title (<=100, with "الحلقة N" + #shorts), description, tags, category_id "24", made_for_kids false, privacy_status "public"}.
    Caption: series name 🔥 الحلقة N, hook line, "تابعونا للحلقة N+1 🔔", a comment question, then hashtags: series tags + #مسلسل_عراقي #دراما_عراقية #مسلسلات_عراقية #قصص_حب #مسلسلات_ذكاء_اصطناعي (+ #fyp on TikTok, #shorts on YouTube).
-   If TikTok or YouTube fails (quota, scope), add the file to tiktok_pending / youtube_pending and retry those first on later runs (max 2 retries per run). Never post the same file twice to the same platform (check log).
+   If YouTube fails (quota, scope), add the file to tiktok_pending / youtube_pending and retry those first on later runs (max 2 retries per run). Never post the same file twice to the same platform (check log).
 8. Advance: next_part_idx += 1; when past last part: next_ep_idx += 1, next_part_idx = 0. short_no += 1. Append to log. Commit + push state.json.
 9. Delete clips older than 14 days from the repo to keep it small (git rm).
 10. If the PC is unreachable: post nothing new; just retry pending items whose clips already exist in the repo; say so in the final message.

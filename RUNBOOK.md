@@ -29,6 +29,9 @@ Source videos are on his PC (remote-devices): C:\Users\HP\Videos\Series\<channel
      If Chrome/extension is unreachable: put the file in tiktok_pending and retry next run.
    youtube account 161424 upload_video {video_url, title (<=100, with "الحلقة N" + #shorts), description, tags, category_id "24", made_for_kids false, privacy_status "public"}.
    Caption: series name 🔥 الحلقة N, hook line, "تابعونا للحلقة N+1 🔔", a comment question, then hashtags: series tags + #مسلسل_عراقي #دراما_عراقية #مسلسلات_عراقية #قصص_حب #مسلسلات_ذكاء_اصطناعي (+ #fyp on TikTok, #shorts on YouTube).
+   NOTE: Windsor plan allows only 1 YouTube upload per day (resets midnight Pacific). Upload the OLDEST youtube_pending item first, at most one per day; every new clip goes to youtube_pending.
+   TikTok: after clicking Publier a dialog 'Continuer à publier ?' may appear -> click 'Publier maintenant'.
+   If the ChatGPT download does not reach Downloads (Chrome blocks repeated downloads), use the frame cover made by make_short.py and note it.
    If TikTok or YouTube fails (quota, scope), add the file to tiktok_pending / youtube_pending and retry those first on later runs (max 2 retries per run). Never post the same file twice to the same platform (check log).
 8. Advance: next_part_idx += 1; when past last part: next_ep_idx += 1, next_part_idx = 0. short_no += 1. Append to log. Commit + push state.json.
 9. Delete clips older than 14 days from the repo to keep it small (git rm).

@@ -19,7 +19,15 @@
    "next_ep_idx": 0,
    "next_part_idx": 1,
    "short_no": 2,
-   "cuts": {}
+   "cuts": {
+    "20261123 - HoFVKIdOolE": [
+     0,
+     125.86,
+     277.39,
+     425.04,
+     554.79
+    ]
+   }
   },
   "wasi": {
    "next_ep_idx": 0,
@@ -47,7 +55,7 @@
   }
  },
  "youtube_pending": [
-  "sheikh_01"
+  "qasr_01"
  ],
  "tiktok_pending": [],
  "log": [
@@ -57,10 +65,17 @@
    "short_no": 1,
    "instagram": "18135880387761651",
    "posted": "2026-12-06T23:05+01:00",
-   "tiktok": "posted 2026-12-06 23:29"
+   "tiktok": "posted 2026-12-06 23:29",
+   "youtube": "63fs_bXef1Y"
+  },
+  {
+   "file": "qasr_01",
+   "series": "qasr",
+   "short_no": 1,
+   "instagram": "18110916572365934",
+   "tiktok": "posted 2026-12-07 21:1x",
+   "posted": "2026-12-07T21:10+01:00",
+   "cover": "frame (ChatGPT download blocked)"
   }
- ],
- "in_progress": {
-  "qasr_01": "manual run 2026-12-07 20:57"
- }
+ ]
 }

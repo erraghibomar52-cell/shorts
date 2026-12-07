@@ -77,5 +77,11 @@
    "posted": "2026-12-07T21:10+01:00",
    "cover": "frame (ChatGPT download blocked)"
   }
+ ],
+ "run_notes": [
+  {
+   "run": "2026-12-07T20:15Z",
+   "result": "PC folder C:\\Users\\HP\\Videos\\Series not connected (access prompt pending on PC) -> no new short (wasi_01 next). YT retry qasr_01 failed: daily limit."
+  }
  ]
 }

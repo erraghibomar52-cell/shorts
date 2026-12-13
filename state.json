@@ -82,6 +82,10 @@
   {
    "run": "2026-12-07T20:15Z",
    "result": "PC folder C:\\Users\\HP\\Videos\\Series not connected (access prompt pending on PC) -> no new short (wasi_01 next). YT retry qasr_01 failed: daily limit."
+  },
+  {
+   "run": "2026-12-13T00:30Z",
+   "result": "Paused, nothing posted: source episodes are from another creator's YouTube channel (غموض الحكايات, @بودكاست.حكايات), not Omar's accounts. Waiting for Omar to confirm he owns the channel or has the creator's permission before reposting. wasi_01 still next; YT qasr_01 still pending."
   }
  ]
 }

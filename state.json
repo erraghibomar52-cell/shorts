@@ -86,6 +86,10 @@
   {
    "run": "2026-12-13T00:30Z",
    "result": "Paused, nothing posted: source episodes are from another creator's YouTube channel (غموض الحكايات, @بودكاست.حكايات), not Omar's accounts. Waiting for Omar to confirm he owns the channel or has the creator's permission before reposting. wasi_01 still next; YT qasr_01 still pending."
+  },
+  {
+   "run": "2026-12-13T20:04Z",
+   "result": "Still paused, nothing posted (incl. YT retry qasr_01): next episode (wasi ep1, 6wtJb0LYyxY) uploader is غموض الحكايات (@بودكاست.حكايات, UCMR-V2mcbcFGhftJkakraYQ), standard license. No confirmation from Omar yet that he owns it or has the creator's permission. PC reachable."
   }
  ]
 }

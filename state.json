@@ -1,5 +1,5 @@
 {
- "rotation_next": 3,
+ "rotation_next": 4,
  "series": {
   "sheikh": {
    "next_ep_idx": 0,
@@ -45,9 +45,18 @@
   },
   "thar": {
    "next_ep_idx": 0,
-   "next_part_idx": 0,
-   "short_no": 1,
-   "cuts": {}
+   "next_part_idx": 1,
+   "short_no": 2,
+   "cuts": {
+    "20261027 - I0nsB3wZs2s": [
+     0,
+     127.1,
+     235.32,
+     361.71,
+     488.81,
+     572.35
+    ]
+   }
   },
   "6months": {
    "next_ep_idx": 0,
@@ -63,10 +72,12 @@
   }
  },
  "youtube_pending": [
-  "wasi_01"
+  "wasi_01",
+  "thar_01"
  ],
  "tiktok_pending": [
-  "wasi_01"
+  "wasi_01",
+  "thar_01"
  ],
  "log": [
   {
@@ -97,6 +108,16 @@
    "tiktok": "pending (Chrome extension unreachable)",
    "youtube": "pending (daily limit used by qasr_01)",
    "cover": "frame (Chrome unreachable, no ChatGPT cover)"
+  },
+  {
+   "file": "thar_01",
+   "series": "thar",
+   "short_no": 1,
+   "instagram": "18149815978607623",
+   "posted": "2026-12-14T20:25+01:00",
+   "tiktok": "pending (Chrome extension unreachable)",
+   "youtube": "pending (daily limit used by qasr_01 today)",
+   "cover": "frame (Chrome unreachable, no ChatGPT cover)"
   }
  ],
  "run_notes": [
@@ -123,6 +144,10 @@
   {
    "run": "2026-12-14T19:33Z",
    "result": "Posted wasi_01 to Instagram. YT: uploaded pending qasr_01 (ARYk1mEhVYA). TikTok wasi_01 queued: Claude in Chrome unreachable (also no ChatGPT cover; frame cover used). Next: rotation 3 = thar."
+  },
+  {
+   "run": "2026-12-14T19:25Z",
+   "result": "Posted thar_01 (عروس الثار ep1 part1, 0-127.1s) to Instagram. TikTok retry wasi_01 + thar_01 not possible: Claude in Chrome unreachable. YouTube: daily limit already used today; pending wasi_01, thar_01. Next: rotation 4 = 6months."
   }
  ],
  "rights": {

@@ -1,5 +1,5 @@
 {
- "rotation_next": 2,
+ "rotation_next": 3,
  "series": {
   "sheikh": {
    "next_ep_idx": 0,
@@ -31,9 +31,17 @@
   },
   "wasi": {
    "next_ep_idx": 0,
-   "next_part_idx": 0,
-   "short_no": 1,
-   "cuts": {}
+   "next_part_idx": 1,
+   "short_no": 2,
+   "cuts": {
+    "20261104 - 6wtJb0LYyxY": [
+     0,
+     140.98,
+     268.37,
+     396.45,
+     511
+    ]
+   }
   },
   "thar": {
    "next_ep_idx": 0,
@@ -55,9 +63,11 @@
   }
  },
  "youtube_pending": [
-  "qasr_01"
+  "wasi_01"
  ],
- "tiktok_pending": [],
+ "tiktok_pending": [
+  "wasi_01"
+ ],
  "log": [
   {
    "file": "sheikh_01",
@@ -75,7 +85,18 @@
    "instagram": "18110916572365934",
    "tiktok": "posted 2026-12-07 21:1x",
    "posted": "2026-12-07T21:10+01:00",
-   "cover": "frame (ChatGPT download blocked)"
+   "cover": "frame (ChatGPT download blocked)",
+   "youtube": "ARYk1mEhVYA"
+  },
+  {
+   "file": "wasi_01",
+   "series": "wasi",
+   "short_no": 1,
+   "instagram": "18128859562937638",
+   "posted": "2026-12-14T20:45+01:00",
+   "tiktok": "pending (Chrome extension unreachable)",
+   "youtube": "pending (daily limit used by qasr_01)",
+   "cover": "frame (Chrome unreachable, no ChatGPT cover)"
   }
  ],
  "run_notes": [
@@ -98,6 +119,10 @@
   {
    "run": "2026-12-14T03:09+01:00",
    "result": "Rights confirmed by Omar (permission from channel owner). Run blocked before posting: GitHub not connected (no push access), Omar's PC not paired (episode wasi ep1 6wtJb0LYyxY unreachable), Windsor connector unavailable in this environment (Instagram/YouTube routes), Instagram connector not linked (browser session ai_.erraghib and TikTok @ai._erraghib are signed in). Nothing posted; wasi_01 still next; youtube_pending qasr_01 unchanged. Omar decided 3 videos/day; ChatGPT deciding exact times."
+  },
+  {
+   "run": "2026-12-14T19:33Z",
+   "result": "Posted wasi_01 to Instagram. YT: uploaded pending qasr_01 (ARYk1mEhVYA). TikTok wasi_01 queued: Claude in Chrome unreachable (also no ChatGPT cover; frame cover used). Next: rotation 3 = thar."
   }
  ],
  "rights": {

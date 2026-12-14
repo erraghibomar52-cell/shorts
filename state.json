@@ -94,6 +94,13 @@
   {
    "run": "2026-12-13T21:13Z",
    "result": "Still paused, nothing posted (incl. YT retry qasr_01): no confirmation from Omar yet that he owns غموض الحكايات or has the creator's permission to repost. wasi_01 still next."
+  },
+  {
+   "run": "2026-12-14T03:09+01:00",
+   "result": "Rights confirmed by Omar (permission from channel owner). Run blocked before posting: GitHub not connected (no push access), Omar's PC not paired (episode wasi ep1 6wtJb0LYyxY unreachable), Windsor connector unavailable in this environment (Instagram/YouTube routes), Instagram connector not linked (browser session ai_.erraghib and TikTok @ai._erraghib are signed in). Nothing posted; wasi_01 still next; youtube_pending qasr_01 unchanged. Omar decided 3 videos/day; ChatGPT deciding exact times."
   }
- ]
+ ],
+ "rights": {
+  "UCMR-V2mcbcFGhftJkakraYQ": "permission confirmed by Omar in chat 2026-12-14 (owner's permission)"
+ }
 }

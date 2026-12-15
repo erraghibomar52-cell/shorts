@@ -86,7 +86,6 @@
   "6months_01"
  ],
  "tiktok_pending": [
-  "wasi_01",
   "thar_01"
  ],
  "log": [
@@ -115,9 +114,9 @@
    "short_no": 1,
    "instagram": "18128859562937638",
    "posted": "2026-12-14T20:45+01:00",
-   "tiktok": "pending (Chrome extension unreachable)",
+   "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7719615798817328397",
    "youtube": "pending (daily limit used by qasr_01)",
-   "cover": "frame (Chrome unreachable, no ChatGPT cover)"
+   "cover": "ChatGPT organized cover 1080x1920 (set on TikTok)"
   },
   {
    "file": "thar_01",
@@ -172,6 +171,10 @@
   {
    "run": "2026-12-15T16:30+01:00",
    "result": "Posted 6months_01 (زواج لمدة 6 شهور ep1 part1, 0-128.09s) to Instagram ai_.erraghib (reel Dg-Y55CtJ94) and TikTok @ai._erraghib (7719559824396061966), ChatGPT cover + AI label both. YouTube oldest pending wasi_01 NOT uploaded: shorts channel Omar Erraghib @OmarErraghib-n7b not available in browser session (Studio on InnerMinute @InnerMinute3D); did not upload to wrong channel. youtube_pending=[wasi_01,thar_01,6months_01], tiktok_pending=[wasi_01,thar_01]. Next rotation 5 = fasliya."
+  },
+  {
+   "run": "2026-12-15T20:30+01:00",
+   "result": "TikTok-only slot (2026-12-15 exception, oldest tiktok_pending only, no Instagram compensation/backlog): posted wasi_01 (مسلسل الوصي ep1 part1, 0-140.98s) to TikTok @ai._erraghib https://www.tiktok.com/@ai._erraghib/video/7719615798817328397, verified newest in TikTok Studio Posts and first on profile, public/Everyone, AI-generated label ON, custom ChatGPT organized cover set. Duplicate check before upload: no الوصي الحلقة 1 on TikTok (latest was 6months_01). Rights: غموض الحكايات UCMR-V2mcbcFGhftJkakraYQ permission confirmed 2026-12-14. tiktok_pending=[thar_01] now; youtube_pending unchanged [wasi_01,thar_01,6months_01]."
   }
  ],
  "rights": {

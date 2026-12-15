@@ -1,5 +1,5 @@
 {
- "rotation_next": 4,
+ "rotation_next": 5,
  "series": {
   "sheikh": {
    "next_ep_idx": 0,
@@ -60,9 +60,18 @@
   },
   "6months": {
    "next_ep_idx": 0,
-   "next_part_idx": 0,
-   "short_no": 1,
-   "cuts": {}
+   "next_part_idx": 1,
+   "short_no": 2,
+   "cuts": {
+    "20261022 - yQgaBSVCwWw": [
+     0,
+     128.09,
+     254.6,
+     381.33,
+     506.57,
+     671.66
+    ]
+   }
   },
   "fasliya": {
    "next_ep_idx": 0,
@@ -73,7 +82,8 @@
  },
  "youtube_pending": [
   "wasi_01",
-  "thar_01"
+  "thar_01",
+  "6months_01"
  ],
  "tiktok_pending": [
   "wasi_01",
@@ -118,6 +128,16 @@
    "tiktok": "pending (Chrome extension unreachable)",
    "youtube": "pending (daily limit used by qasr_01 today)",
    "cover": "frame (Chrome unreachable, no ChatGPT cover)"
+  },
+  {
+   "file": "6months_01",
+   "series": "6months",
+   "short_no": 1,
+   "instagram": "https://www.instagram.com/ai_.erraghib/reel/Dg-Y55CtJ94/",
+   "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7719559824396061966",
+   "youtube": "pending (oldest wasi_01 first; channel @OmarErraghib-n7b not in browser session)",
+   "posted": "2026-12-15T16:54+01:00",
+   "cover": "ChatGPT organized cover 1080x1920"
   }
  ],
  "run_notes": [
@@ -148,6 +168,10 @@
   {
    "run": "2026-12-14T19:25Z",
    "result": "Posted thar_01 (عروس الثار ep1 part1, 0-127.1s) to Instagram. TikTok retry wasi_01 + thar_01 not possible: Claude in Chrome unreachable. YouTube: daily limit already used today; pending wasi_01, thar_01. Next: rotation 4 = 6months."
+  },
+  {
+   "run": "2026-12-15T16:30+01:00",
+   "result": "Posted 6months_01 (زواج لمدة 6 شهور ep1 part1, 0-128.09s) to Instagram ai_.erraghib (reel Dg-Y55CtJ94) and TikTok @ai._erraghib (7719559824396061966), ChatGPT cover + AI label both. YouTube oldest pending wasi_01 NOT uploaded: shorts channel Omar Erraghib @OmarErraghib-n7b not available in browser session (Studio on InnerMinute @InnerMinute3D); did not upload to wrong channel. youtube_pending=[wasi_01,thar_01,6months_01], tiktok_pending=[wasi_01,thar_01]. Next rotation 5 = fasliya."
   }
  ],
  "rights": {

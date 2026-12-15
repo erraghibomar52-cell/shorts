@@ -1,5 +1,5 @@
 {
- "rotation_next": 5,
+ "rotation_next": 6,
  "series": {
   "sheikh": {
    "next_ep_idx": 0,
@@ -75,18 +75,27 @@
   },
   "fasliya": {
    "next_ep_idx": 0,
-   "next_part_idx": 0,
-   "short_no": 1,
-   "cuts": {}
+   "next_part_idx": 1,
+   "short_no": 2,
+   "cuts": {
+    "20261204 - PCMWka4h9xM": [
+     0,
+     148.86,
+     244.1,
+     365.5,
+     516.9
+    ]
+   }
   }
  },
  "youtube_pending": [
-  "wasi_01",
   "thar_01",
-  "6months_01"
+  "6months_01",
+  "fasliya_01"
  ],
  "tiktok_pending": [
-  "thar_01"
+  "thar_01",
+  "fasliya_01"
  ],
  "log": [
   {
@@ -115,7 +124,7 @@
    "instagram": "18128859562937638",
    "posted": "2026-12-14T20:45+01:00",
    "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7719615798817328397",
-   "youtube": "pending (daily limit used by qasr_01)",
+   "youtube": "BtTfbQcvr7s",
    "cover": "ChatGPT organized cover 1080x1920 (set on TikTok)"
   },
   {
@@ -137,6 +146,16 @@
    "youtube": "pending (oldest wasi_01 first; channel @OmarErraghib-n7b not in browser session)",
    "posted": "2026-12-15T16:54+01:00",
    "cover": "ChatGPT organized cover 1080x1920"
+  },
+  {
+   "file": "fasliya_01",
+   "series": "fasliya",
+   "short_no": 1,
+   "instagram": "17873605569662703",
+   "posted": "2026-12-15T20:55+01:00",
+   "tiktok": "pending (Chrome extension unreachable)",
+   "youtube": "pending (daily limit used by wasi_01)",
+   "cover": "frame (Chrome unreachable, no ChatGPT cover)"
   }
  ],
  "run_notes": [
@@ -175,6 +194,10 @@
   {
    "run": "2026-12-15T20:30+01:00",
    "result": "TikTok-only slot (2026-12-15 exception, oldest tiktok_pending only, no Instagram compensation/backlog): posted wasi_01 (مسلسل الوصي ep1 part1, 0-140.98s) to TikTok @ai._erraghib https://www.tiktok.com/@ai._erraghib/video/7719615798817328397, verified newest in TikTok Studio Posts and first on profile, public/Everyone, AI-generated label ON, custom ChatGPT organized cover set. Duplicate check before upload: no الوصي الحلقة 1 on TikTok (latest was 6months_01). Rights: غموض الحكايات UCMR-V2mcbcFGhftJkakraYQ permission confirmed 2026-12-14. tiktok_pending=[thar_01] now; youtube_pending unchanged [wasi_01,thar_01,6months_01]."
+  },
+  {
+   "run": "2026-12-15T19:45Z",
+   "result": "Posted fasliya_01 (فصلية الشيخ ep1 part1, 0-148.86s) to Instagram (17873605569662703). YouTube: uploaded oldest pending wasi_01 via Windsor (BtTfbQcvr7s). Claude in Chrome unreachable: no ChatGPT cover (frame used), TikTok retry thar_01 + fasliya_01 not possible. Cuts note: no silence in 100-150s window after 148.86 (gap 244-348s), used nearest 244.1. Added fasliya episodes 49357CljcUA, H4EMo8eLl3Y. Next rotation 6 = sheikh (6%6=0)."
   }
  ],
  "rights": {

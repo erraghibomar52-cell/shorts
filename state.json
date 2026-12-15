@@ -1,10 +1,10 @@
 {
- "rotation_next": 6,
+ "rotation_next": 7,
  "series": {
   "sheikh": {
    "next_ep_idx": 0,
-   "next_part_idx": 1,
-   "short_no": 2,
+   "next_part_idx": 2,
+   "short_no": 3,
    "cuts": {
     "20261116 - EeA0KRG41jc": [
      0,
@@ -91,11 +91,13 @@
  "youtube_pending": [
   "thar_01",
   "6months_01",
-  "fasliya_01"
+  "fasliya_01",
+  "sheikh_02"
  ],
  "tiktok_pending": [
   "thar_01",
-  "fasliya_01"
+  "fasliya_01",
+  "sheikh_02"
  ],
  "log": [
   {
@@ -156,6 +158,16 @@
    "tiktok": "pending (Chrome extension unreachable)",
    "youtube": "pending (daily limit used by wasi_01)",
    "cover": "frame (Chrome unreachable, no ChatGPT cover)"
+  },
+  {
+   "file": "sheikh_02",
+   "series": "sheikh",
+   "short_no": 2,
+   "instagram": "17969501058253373",
+   "posted": "2026-12-15T21:20+01:00",
+   "tiktok": "pending (Chrome extension unreachable)",
+   "youtube": "pending (daily limit used by wasi_01 today)",
+   "cover": "frame (Chrome unreachable, no ChatGPT cover)"
   }
  ],
  "run_notes": [
@@ -198,6 +210,10 @@
   {
    "run": "2026-12-15T19:45Z",
    "result": "Posted fasliya_01 (فصلية الشيخ ep1 part1, 0-148.86s) to Instagram (17873605569662703). YouTube: uploaded oldest pending wasi_01 via Windsor (BtTfbQcvr7s). Claude in Chrome unreachable: no ChatGPT cover (frame used), TikTok retry thar_01 + fasliya_01 not possible. Cuts note: no silence in 100-150s window after 148.86 (gap 244-348s), used nearest 244.1. Added fasliya episodes 49357CljcUA, H4EMo8eLl3Y. Next rotation 6 = sheikh (6%6=0)."
+  },
+  {
+   "run": "2026-12-15T21:13+01:00",
+   "result": "Posted sheikh_02 (مسلسل الشيخ ep1 part2, 141.73-271.8s) to Instagram (17969501058253373). YouTube not tried: daily limit already used by wasi_01 (19:52Z). Claude in Chrome unreachable: no ChatGPT cover (frame used), TikTok retry thar_01 + fasliya_01 not possible. youtube_pending=[thar_01,6months_01,fasliya_01,sheikh_02], tiktok_pending=[thar_01,fasliya_01,sheikh_02]. Next rotation 7 = qasr."
   }
  ],
  "rights": {

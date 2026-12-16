@@ -1,5 +1,5 @@
 {
- "rotation_next": 7,
+ "rotation_next": 8,
  "series": {
   "sheikh": {
    "next_ep_idx": 0,
@@ -17,8 +17,8 @@
   },
   "qasr": {
    "next_ep_idx": 0,
-   "next_part_idx": 1,
-   "short_no": 2,
+   "next_part_idx": 2,
+   "short_no": 3,
    "cuts": {
     "20261123 - HoFVKIdOolE": [
      0,
@@ -89,16 +89,12 @@
   }
  },
  "youtube_pending": [
-  "thar_01",
   "6months_01",
   "fasliya_01",
-  "sheikh_02"
+  "sheikh_02",
+  "qasr_02"
  ],
- "tiktok_pending": [
-  "thar_01",
-  "fasliya_01",
-  "sheikh_02"
- ],
+ "tiktok_pending": [],
  "log": [
   {
    "file": "sheikh_01",
@@ -135,8 +131,8 @@
    "short_no": 1,
    "instagram": "18149815978607623",
    "posted": "2026-12-14T20:25+01:00",
-   "tiktok": "pending (Chrome extension unreachable)",
-   "youtube": "pending (daily limit used by qasr_01 today)",
+   "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7719863614600957214 (found already posted 2026-12-16 12:33)",
+   "youtube": "xAtcUSxqbmk",
    "cover": "frame (Chrome unreachable, no ChatGPT cover)"
   },
   {
@@ -155,7 +151,7 @@
    "short_no": 1,
    "instagram": "17873605569662703",
    "posted": "2026-12-15T20:55+01:00",
-   "tiktok": "pending (Chrome extension unreachable)",
+   "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7719998727624183053",
    "youtube": "pending (daily limit used by wasi_01)",
    "cover": "frame (Chrome unreachable, no ChatGPT cover)"
   },
@@ -165,9 +161,19 @@
    "short_no": 2,
    "instagram": "17969501058253373",
    "posted": "2026-12-15T21:20+01:00",
-   "tiktok": "pending (Chrome extension unreachable)",
+   "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7719999070739254542",
    "youtube": "pending (daily limit used by wasi_01 today)",
    "cover": "frame (Chrome unreachable, no ChatGPT cover)"
+  },
+  {
+   "file": "qasr_02",
+   "series": "qasr",
+   "short_no": 2,
+   "instagram": "18109407728010457",
+   "posted": "2026-12-16T21:21+01:00",
+   "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7719999439850458381",
+   "youtube": "pending (daily limit used by thar_01 today)",
+   "cover": "ChatGPT cover 1080x1920 (Instagram + TikTok)"
   }
  ],
  "run_notes": [
@@ -214,6 +220,10 @@
   {
    "run": "2026-12-15T21:13+01:00",
    "result": "Posted sheikh_02 (مسلسل الشيخ ep1 part2, 141.73-271.8s) to Instagram (17969501058253373). YouTube not tried: daily limit already used by wasi_01 (19:52Z). Claude in Chrome unreachable: no ChatGPT cover (frame used), TikTok retry thar_01 + fasliya_01 not possible. youtube_pending=[thar_01,6months_01,fasliya_01,sheikh_02], tiktok_pending=[thar_01,fasliya_01,sheikh_02]. Next rotation 7 = qasr."
+  },
+  {
+   "run": "2026-12-16T20:04Z",
+   "result": "Posted qasr_02 (خادمة قصر المليونير ep1 part2, 125.86-277.39s) to Instagram (18109407728010457) and TikTok (7719999439850458381) with ChatGPT cover + AI label. YouTube: uploaded oldest pending thar_01 (xAtcUSxqbmk). TikTok pending: thar_01 was already on TikTok (12:33, not reposted); posted fasliya_01 + sheikh_02. Ghumud folder has 3 new episodes (WJmQQ6Vy20U, W-ryEQDhuyw, ei7b4f3-DXc) of a new series (سخرو من وزنها / الملياردير) not yet in series.json. youtube_pending=[6months_01,fasliya_01,sheikh_02,qasr_02] (note: clips/6months_01.mp4 missing from repo). Next rotation 8 = wasi."
   }
  ],
  "rights": {

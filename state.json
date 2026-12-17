@@ -1,5 +1,5 @@
 {
- "rotation_next": 9,
+ "rotation_next": 10,
  "series": {
   "sheikh": {
    "next_ep_idx": 0,
@@ -45,8 +45,8 @@
   },
   "thar": {
    "next_ep_idx": 0,
-   "next_part_idx": 1,
-   "short_no": 2,
+   "next_part_idx": 2,
+   "short_no": 3,
    "cuts": {
     "20261027 - I0nsB3wZs2s": [
      0,
@@ -92,7 +92,8 @@
   "fasliya_01",
   "sheikh_02",
   "qasr_02",
-  "wasi_02"
+  "wasi_02",
+  "thar_02"
  ],
  "tiktok_pending": [],
  "log": [
@@ -184,6 +185,16 @@
    "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7720358178940062989",
    "youtube": "pending (daily limit used by 6months_01)",
    "cover": "frame (ChatGPT cover made but Downloads folder not connected to session)"
+  },
+  {
+   "file": "thar_02",
+   "series": "thar",
+   "short_no": 2,
+   "instagram": "posted 2026-12-17 20:20Z (Windsor call timed out; history shows succeeded, no media id)",
+   "posted": "2026-12-17T21:20+01:00",
+   "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7720370739374755085",
+   "youtube": "pending (daily limit used by 6months_01 today)",
+   "cover": "frame (ChatGPT skipped: Downloads folder not connected)"
   }
  ],
  "run_notes": [
@@ -238,6 +249,10 @@
   {
    "run": "2026-12-17T19:18Z",
    "result": "Posted wasi_02 (مسلسل الوصي ep1 part2, 140.98-268.37s) to Instagram + TikTok (7720358178940062989, AI label on, public). YouTube: re-rendered missing 6months_01 and uploaded it (jarRT8bF0CI). Cover: ChatGPT image generated but download went to C:\\Users\\HP\\Downloads which is not a connected folder (only Videos\\Series) -> frame cover used. Hook on wasi_02 is close to wasi_01's. NOTE: TikTok Studio shows posts today NOT made by this pipeline/state: فصلية الشيخ الحلقة 2 (12:33), مسلسل الشيخ الحلقة 3 (16:34), خادمة قصر المليونير الحلقة 3 (20:31) - state short_no for fasliya/sheikh/qasr may now clash; ask Omar. youtube_pending=[fasliya_01,sheikh_02,qasr_02,wasi_02]. Next rotation 9 = thar."
+  },
+  {
+   "run": "2026-12-17T20:13Z",
+   "result": "Posted thar_02 (عروس الثار ep1 part2, 127.1-235.32s) to Instagram + TikTok (7720370739374755085, AI label on, public). YouTube not tried: daily limit already used today (6months_01). Hook too close to thar_01's (same idea). Frame cover (Downloads not connected). youtube_pending=[fasliya_01,sheikh_02,qasr_02,wasi_02,thar_02]. Next rotation 10 = 6months. Unexplained TikTok posts (fasliya 2, sheikh 3, qasr 3) still there; ask Omar."
   }
  ],
  "rights": {

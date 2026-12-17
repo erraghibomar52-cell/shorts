@@ -1,5 +1,5 @@
 {
- "rotation_next": 8,
+ "rotation_next": 9,
  "series": {
   "sheikh": {
    "next_ep_idx": 0,
@@ -31,8 +31,8 @@
   },
   "wasi": {
    "next_ep_idx": 0,
-   "next_part_idx": 1,
-   "short_no": 2,
+   "next_part_idx": 2,
+   "short_no": 3,
    "cuts": {
     "20261104 - 6wtJb0LYyxY": [
      0,
@@ -89,10 +89,10 @@
   }
  },
  "youtube_pending": [
-  "6months_01",
   "fasliya_01",
   "sheikh_02",
-  "qasr_02"
+  "qasr_02",
+  "wasi_02"
  ],
  "tiktok_pending": [],
  "log": [
@@ -141,7 +141,7 @@
    "short_no": 1,
    "instagram": "https://www.instagram.com/ai_.erraghib/reel/Dg-Y55CtJ94/",
    "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7719559824396061966",
-   "youtube": "pending (oldest wasi_01 first; channel @OmarErraghib-n7b not in browser session)",
+   "youtube": "jarRT8bF0CI (2026-12-17, clip re-rendered: was missing from repo)",
    "posted": "2026-12-15T16:54+01:00",
    "cover": "ChatGPT organized cover 1080x1920"
   },
@@ -174,6 +174,16 @@
    "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7719999439850458381",
    "youtube": "pending (daily limit used by thar_01 today)",
    "cover": "ChatGPT cover 1080x1920 (Instagram + TikTok)"
+  },
+  {
+   "file": "wasi_02",
+   "series": "wasi",
+   "short_no": 2,
+   "instagram": "posted 2026-12-17 19:27Z (Windsor call timed out; history shows succeeded, no media id)",
+   "posted": "2026-12-17T20:27+01:00",
+   "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7720358178940062989",
+   "youtube": "pending (daily limit used by 6months_01)",
+   "cover": "frame (ChatGPT cover made but Downloads folder not connected to session)"
   }
  ],
  "run_notes": [
@@ -224,6 +234,10 @@
   {
    "run": "2026-12-16T20:04Z",
    "result": "Posted qasr_02 (خادمة قصر المليونير ep1 part2, 125.86-277.39s) to Instagram (18109407728010457) and TikTok (7719999439850458381) with ChatGPT cover + AI label. YouTube: uploaded oldest pending thar_01 (xAtcUSxqbmk). TikTok pending: thar_01 was already on TikTok (12:33, not reposted); posted fasliya_01 + sheikh_02. Ghumud folder has 3 new episodes (WJmQQ6Vy20U, W-ryEQDhuyw, ei7b4f3-DXc) of a new series (سخرو من وزنها / الملياردير) not yet in series.json. youtube_pending=[6months_01,fasliya_01,sheikh_02,qasr_02] (note: clips/6months_01.mp4 missing from repo). Next rotation 8 = wasi."
+  },
+  {
+   "run": "2026-12-17T19:18Z",
+   "result": "Posted wasi_02 (مسلسل الوصي ep1 part2, 140.98-268.37s) to Instagram + TikTok (7720358178940062989, AI label on, public). YouTube: re-rendered missing 6months_01 and uploaded it (jarRT8bF0CI). Cover: ChatGPT image generated but download went to C:\\Users\\HP\\Downloads which is not a connected folder (only Videos\\Series) -> frame cover used. Hook on wasi_02 is close to wasi_01's. NOTE: TikTok Studio shows posts today NOT made by this pipeline/state: فصلية الشيخ الحلقة 2 (12:33), مسلسل الشيخ الحلقة 3 (16:34), خادمة قصر المليونير الحلقة 3 (20:31) - state short_no for fasliya/sheikh/qasr may now clash; ask Omar. youtube_pending=[fasliya_01,sheikh_02,qasr_02,wasi_02]. Next rotation 9 = thar."
   }
  ],
  "rights": {

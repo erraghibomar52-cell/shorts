@@ -1,5 +1,5 @@
 {
- "rotation_next": 11,
+ "rotation_next": 12,
  "series": {
   "sheikh": {
    "next_ep_idx": 0,
@@ -75,8 +75,8 @@
   },
   "fasliya": {
    "next_ep_idx": 0,
-   "next_part_idx": 1,
-   "short_no": 2,
+   "next_part_idx": 2,
+   "short_no": 3,
    "cuts": {
     "20261204 - PCMWka4h9xM": [
      0,
@@ -93,11 +93,10 @@
   "qasr_02",
   "wasi_02",
   "thar_02",
-  "6months_02"
+  "6months_02",
+  "fasliya_02"
  ],
- "tiktok_pending": [
-  "6months_02"
- ],
+ "tiktok_pending": [],
  "log": [
   {
    "file": "sheikh_01",
@@ -204,10 +203,21 @@
    "short_no": 2,
    "instagram": "18405991060207818",
    "posted": "2026-12-19T16:45Z",
-   "tiktok": "pending (Claude in Chrome unreachable)",
+   "tiktok": "held: TikTok already has 'زواج لمدة 6 شهور الحلقة 2' (18 déc 20:30, not from this pipeline) - ask Omar",
    "youtube": "pending (daily limit used by fasliya_01)",
    "cover": "frame (Chrome unreachable, no ChatGPT cover)",
    "hook": "اتفاق ست شهور.. والغيرة بدت تحرگ گلبه!"
+  },
+  {
+   "file": "fasliya_02",
+   "series": "fasliya",
+   "short_no": 2,
+   "instagram": "18225524092350925",
+   "posted": "2026-12-19T17:20Z",
+   "tiktok": "held: TikTok already has 'فصلية الشيخ الحلقة 2' (17 déc 12:33, not from this pipeline) - ask Omar",
+   "youtube": "pending (daily limit used by fasliya_01 today)",
+   "cover": "frame (ChatGPT skipped: Downloads folder not connected)",
+   "hook": "حضنت صورة أهلها.. وزفّوها غصبن عليها!"
   }
  ],
  "run_notes": [
@@ -270,9 +280,17 @@
   {
    "run": "2026-12-19T16:45Z",
    "result": "Posted 6months_02 (زواج لمدة 6 شهور ep1 part2, 128.09-254.6s) to Instagram (18405991060207818, AI label). YouTube: uploaded oldest pending fasliya_01 (3UR3i_HoGRA). Claude in Chrome unreachable: no ChatGPT cover (frame used), TikTok 6months_02 queued. youtube_pending=[sheikh_02,qasr_02,wasi_02,thar_02,6months_02], tiktok_pending=[6months_02]. Next rotation 11 = fasliya."
+  },
+  {
+   "run": "2026-12-19T17:20Z",
+   "result": "Posted fasliya_02 (فصلية الشيخ ep1 part2, 148.86-244.1s) to Instagram (18225524092350925, AI label). YouTube not tried: daily limit used by fasliya_01 today. TikTok NOT posted (6months_02 retry + fasliya_02): TikTok Studio already shows 6months الحلقة 2 (18 déc) and fasliya الحلقة 2 (17 déc) plus thar/wasi up to الحلقة 4 from another pipeline; moved both to tiktok_hold to avoid duplicate episode numbers - needs Omar's decision. Frame cover (Downloads not connected). youtube_pending=[sheikh_02,qasr_02,wasi_02,thar_02,6months_02,fasliya_02]. Next rotation 12 = sheikh."
   }
  ],
  "rights": {
   "UCMR-V2mcbcFGhftJkakraYQ": "permission confirmed by Omar in chat 2026-12-14 (owner's permission)"
- }
+ },
+ "tiktok_hold": [
+  "6months_02",
+  "fasliya_02"
+ ]
 }

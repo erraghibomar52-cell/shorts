@@ -1,10 +1,10 @@
 {
- "rotation_next": 12,
+ "rotation_next": 13,
  "series": {
   "sheikh": {
    "next_ep_idx": 0,
-   "next_part_idx": 2,
-   "short_no": 3,
+   "next_part_idx": 3,
+   "short_no": 4,
    "cuts": {
     "20261116 - EeA0KRG41jc": [
      0,
@@ -94,7 +94,8 @@
   "wasi_02",
   "thar_02",
   "6months_02",
-  "fasliya_02"
+  "fasliya_02",
+  "sheikh_03"
  ],
  "tiktok_pending": [],
  "log": [
@@ -218,6 +219,17 @@
    "youtube": "pending (daily limit used by fasliya_01 today)",
    "cover": "frame (ChatGPT skipped: Downloads folder not connected)",
    "hook": "حضنت صورة أهلها.. وزفّوها غصبن عليها!"
+  },
+  {
+   "file": "sheikh_03",
+   "series": "sheikh",
+   "short_no": 3,
+   "instagram": "18152557351600109",
+   "posted": "2026-12-19T23:40Z",
+   "tiktok": "held: TikTok already has 'مسلسل الشيخ الحلقة 3' (17 déc 16:34, not from this pipeline) - ask Omar",
+   "youtube": "pending (daily limit used by fasliya_01 today, Pacific day 2026-12-19)",
+   "cover": "frame (ChatGPT skipped: Downloads folder not connected)",
+   "hook": "تزوجها حتى يحميها.. بس منو يحمي گلبه؟"
   }
  ],
  "run_notes": [
@@ -284,6 +296,10 @@
   {
    "run": "2026-12-19T17:20Z",
    "result": "Posted fasliya_02 (فصلية الشيخ ep1 part2, 148.86-244.1s) to Instagram (18225524092350925, AI label). YouTube not tried: daily limit used by fasliya_01 today. TikTok NOT posted (6months_02 retry + fasliya_02): TikTok Studio already shows 6months الحلقة 2 (18 déc) and fasliya الحلقة 2 (17 déc) plus thar/wasi up to الحلقة 4 from another pipeline; moved both to tiktok_hold to avoid duplicate episode numbers - needs Omar's decision. Frame cover (Downloads not connected). youtube_pending=[sheikh_02,qasr_02,wasi_02,thar_02,6months_02,fasliya_02]. Next rotation 12 = sheikh."
+  },
+  {
+   "run": "2026-12-19T23:40Z",
+   "result": "Posted sheikh_03 (مسلسل الشيخ ep1 part3, 271.8-400.15s) to Instagram (18152557351600109, AI label). YouTube not tried: Windsor daily limit already used by fasliya_01 (same Pacific day). TikTok sheikh_03 held: TikTok already shows 'مسلسل الشيخ الحلقة 3' from another pipeline; tiktok_hold=[6months_02,fasliya_02,sheikh_03] waits for Omar's decision. Frame cover (Downloads not connected). youtube_pending=[sheikh_02,qasr_02,wasi_02,thar_02,6months_02,fasliya_02,sheikh_03]. Next rotation 13 = qasr."
   }
  ],
  "rights": {
@@ -291,6 +307,7 @@
  },
  "tiktok_hold": [
   "6months_02",
-  "fasliya_02"
+  "fasliya_02",
+  "sheikh_03"
  ]
 }

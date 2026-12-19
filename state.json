@@ -1,5 +1,5 @@
 {
- "rotation_next": 10,
+ "rotation_next": 11,
  "series": {
   "sheikh": {
    "next_ep_idx": 0,
@@ -60,8 +60,8 @@
   },
   "6months": {
    "next_ep_idx": 0,
-   "next_part_idx": 1,
-   "short_no": 2,
+   "next_part_idx": 2,
+   "short_no": 3,
    "cuts": {
     "20261022 - yQgaBSVCwWw": [
      0,
@@ -89,13 +89,15 @@
   }
  },
  "youtube_pending": [
-  "fasliya_01",
   "sheikh_02",
   "qasr_02",
   "wasi_02",
-  "thar_02"
+  "thar_02",
+  "6months_02"
  ],
- "tiktok_pending": [],
+ "tiktok_pending": [
+  "6months_02"
+ ],
  "log": [
   {
    "file": "sheikh_01",
@@ -153,7 +155,7 @@
    "instagram": "17873605569662703",
    "posted": "2026-12-15T20:55+01:00",
    "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7719998727624183053",
-   "youtube": "pending (daily limit used by wasi_01)",
+   "youtube": "3UR3i_HoGRA (2026-12-19)",
    "cover": "frame (Chrome unreachable, no ChatGPT cover)"
   },
   {
@@ -195,6 +197,17 @@
    "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7720370739374755085",
    "youtube": "pending (daily limit used by 6months_01 today)",
    "cover": "frame (ChatGPT skipped: Downloads folder not connected)"
+  },
+  {
+   "file": "6months_02",
+   "series": "6months",
+   "short_no": 2,
+   "instagram": "18405991060207818",
+   "posted": "2026-12-19T16:45Z",
+   "tiktok": "pending (Claude in Chrome unreachable)",
+   "youtube": "pending (daily limit used by fasliya_01)",
+   "cover": "frame (Chrome unreachable, no ChatGPT cover)",
+   "hook": "اتفاق ست شهور.. والغيرة بدت تحرگ گلبه!"
   }
  ],
  "run_notes": [
@@ -253,6 +266,10 @@
   {
    "run": "2026-12-17T20:13Z",
    "result": "Posted thar_02 (عروس الثار ep1 part2, 127.1-235.32s) to Instagram + TikTok (7720370739374755085, AI label on, public). YouTube not tried: daily limit already used today (6months_01). Hook too close to thar_01's (same idea). Frame cover (Downloads not connected). youtube_pending=[fasliya_01,sheikh_02,qasr_02,wasi_02,thar_02]. Next rotation 10 = 6months. Unexplained TikTok posts (fasliya 2, sheikh 3, qasr 3) still there; ask Omar."
+  },
+  {
+   "run": "2026-12-19T16:45Z",
+   "result": "Posted 6months_02 (زواج لمدة 6 شهور ep1 part2, 128.09-254.6s) to Instagram (18405991060207818, AI label). YouTube: uploaded oldest pending fasliya_01 (3UR3i_HoGRA). Claude in Chrome unreachable: no ChatGPT cover (frame used), TikTok 6months_02 queued. youtube_pending=[sheikh_02,qasr_02,wasi_02,thar_02,6months_02], tiktok_pending=[6months_02]. Next rotation 11 = fasliya."
   }
  ],
  "rights": {

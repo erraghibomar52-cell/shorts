@@ -1,5 +1,5 @@
 {
- "rotation_next": 13,
+ "rotation_next": 14,
  "series": {
   "sheikh": {
    "next_ep_idx": 0,
@@ -17,8 +17,8 @@
   },
   "qasr": {
    "next_ep_idx": 0,
-   "next_part_idx": 2,
-   "short_no": 3,
+   "next_part_idx": 3,
+   "short_no": 4,
    "cuts": {
     "20261123 - HoFVKIdOolE": [
      0,
@@ -89,13 +89,13 @@
   }
  },
  "youtube_pending": [
-  "sheikh_02",
   "qasr_02",
   "wasi_02",
   "thar_02",
   "6months_02",
   "fasliya_02",
-  "sheikh_03"
+  "sheikh_03",
+  "qasr_03"
  ],
  "tiktok_pending": [],
  "log": [
@@ -165,7 +165,7 @@
    "instagram": "17969501058253373",
    "posted": "2026-12-15T21:20+01:00",
    "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7719999070739254542",
-   "youtube": "pending (daily limit used by wasi_01 today)",
+   "youtube": "XqZfOanldnE (2026-12-20)",
    "cover": "frame (Chrome unreachable, no ChatGPT cover)"
   },
   {
@@ -230,6 +230,17 @@
    "youtube": "pending (daily limit used by fasliya_01 today, Pacific day 2026-12-19)",
    "cover": "frame (ChatGPT skipped: Downloads folder not connected)",
    "hook": "تزوجها حتى يحميها.. بس منو يحمي گلبه؟"
+  },
+  {
+   "file": "qasr_03",
+   "series": "qasr",
+   "short_no": 3,
+   "instagram": "18136083244830406",
+   "posted": "2026-12-20T20:45Z",
+   "tiktok": "held: TikTok already has 'خادمة قصر المليونير الحلقة 3' and الحلقة 4 (20 déc 20:30) from another pipeline - ask Omar",
+   "youtube": "pending (daily limit used by sheikh_02 today)",
+   "cover": "frame (ChatGPT skipped: Downloads folder not connected)",
+   "hook": "أول يوم بالقصر.. وعيونه ما فارقتها!"
   }
  ],
  "run_notes": [
@@ -300,6 +311,10 @@
   {
    "run": "2026-12-19T23:40Z",
    "result": "Posted sheikh_03 (مسلسل الشيخ ep1 part3, 271.8-400.15s) to Instagram (18152557351600109, AI label). YouTube not tried: Windsor daily limit already used by fasliya_01 (same Pacific day). TikTok sheikh_03 held: TikTok already shows 'مسلسل الشيخ الحلقة 3' from another pipeline; tiktok_hold=[6months_02,fasliya_02,sheikh_03] waits for Omar's decision. Frame cover (Downloads not connected). youtube_pending=[sheikh_02,qasr_02,wasi_02,thar_02,6months_02,fasliya_02,sheikh_03]. Next rotation 13 = qasr."
+  },
+  {
+   "run": "2026-12-20T20:40Z",
+   "result": "Posted qasr_03 (خادمة قصر المليونير ep1 part3, 277.39-425.04s) to Instagram (18136083244830406, AI label). YouTube: uploaded oldest pending sheikh_02 (XqZfOanldnE). TikTok qasr_03 held: TikTok Studio shows other pipeline already at qasr الحلقة 4, sheikh 4, fasliya 3, 6months 3 (posted 20 Dec). tiktok_hold=[6months_02,fasliya_02,sheikh_03,qasr_03] waits for Omar. Frame cover (Downloads not connected). youtube_pending=[qasr_02,wasi_02,thar_02,6months_02,fasliya_02,sheikh_03,qasr_03]. Next rotation 14 = wasi."
   }
  ],
  "rights": {
@@ -308,6 +323,7 @@
  "tiktok_hold": [
   "6months_02",
   "fasliya_02",
-  "sheikh_03"
+  "sheikh_03",
+  "qasr_03"
  ]
 }

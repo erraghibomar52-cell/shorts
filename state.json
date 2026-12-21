@@ -1,5 +1,5 @@
 {
- "rotation_next": 14,
+ "rotation_next": 15,
  "series": {
   "sheikh": {
    "next_ep_idx": 0,
@@ -31,8 +31,8 @@
   },
   "wasi": {
    "next_ep_idx": 0,
-   "next_part_idx": 2,
-   "short_no": 3,
+   "next_part_idx": 3,
+   "short_no": 4,
    "cuts": {
     "20261104 - 6wtJb0LYyxY": [
      0,
@@ -89,13 +89,13 @@
   }
  },
  "youtube_pending": [
-  "qasr_02",
   "wasi_02",
   "thar_02",
   "6months_02",
   "fasliya_02",
   "sheikh_03",
-  "qasr_03"
+  "qasr_03",
+  "wasi_03"
  ],
  "tiktok_pending": [],
  "log": [
@@ -175,7 +175,7 @@
    "instagram": "18109407728010457",
    "posted": "2026-12-16T21:21+01:00",
    "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7719999439850458381",
-   "youtube": "pending (daily limit used by thar_01 today)",
+   "youtube": "J6zeOFxd0u8 (2026-12-21)",
    "cover": "ChatGPT cover 1080x1920 (Instagram + TikTok)"
   },
   {
@@ -241,6 +241,17 @@
    "youtube": "pending (daily limit used by sheikh_02 today)",
    "cover": "frame (ChatGPT skipped: Downloads folder not connected)",
    "hook": "أول يوم بالقصر.. وعيونه ما فارقتها!"
+  },
+  {
+   "file": "wasi_03",
+   "series": "wasi",
+   "short_no": 3,
+   "instagram": "18103295261661703",
+   "posted": "2026-12-21T22:25Z",
+   "tiktok": "held: TikTok already has مسلسل الوصي up to الحلقة 4 from another pipeline - ask Omar",
+   "youtube": "pending (daily limit used by qasr_02 today)",
+   "cover": "frame (ChatGPT skipped: Downloads folder not connected)",
+   "hook": "تحدّته بالليل.. والصبح صار زوجها!"
   }
  ],
  "run_notes": [
@@ -315,6 +326,10 @@
   {
    "run": "2026-12-20T20:40Z",
    "result": "Posted qasr_03 (خادمة قصر المليونير ep1 part3, 277.39-425.04s) to Instagram (18136083244830406, AI label). YouTube: uploaded oldest pending sheikh_02 (XqZfOanldnE). TikTok qasr_03 held: TikTok Studio shows other pipeline already at qasr الحلقة 4, sheikh 4, fasliya 3, 6months 3 (posted 20 Dec). tiktok_hold=[6months_02,fasliya_02,sheikh_03,qasr_03] waits for Omar. Frame cover (Downloads not connected). youtube_pending=[qasr_02,wasi_02,thar_02,6months_02,fasliya_02,sheikh_03,qasr_03]. Next rotation 14 = wasi."
+  },
+  {
+   "run": "2026-12-21T22:25Z",
+   "result": "Posted wasi_03 (مسلسل الوصي ep1 part3, 268.37-396.45s) to Instagram (18103295261661703, AI label). YouTube: uploaded oldest pending qasr_02 (J6zeOFxd0u8). TikTok wasi_03 held (other pipeline already at wasi الحلقة 4). Frame cover (Downloads not connected). youtube_pending=[\"wasi_02\", \"thar_02\", \"6months_02\", \"fasliya_02\", \"sheikh_03\", \"qasr_03\", \"wasi_03\"]. tiktok_hold now 5 items, waiting for Omar. Next rotation 15 = thar."
   }
  ],
  "rights": {
@@ -324,6 +339,7 @@
   "6months_02",
   "fasliya_02",
   "sheikh_03",
-  "qasr_03"
+  "qasr_03",
+  "wasi_03"
  ]
 }

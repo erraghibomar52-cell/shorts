@@ -364,6 +364,10 @@
   {
    "run": "2026-12-24T20:10Z",
    "result": "Cut 6months_03 (زواج لمدة 6 شهور ep1 part3, 254.6-381.33s) and pushed clip. Instagram FAILED: Windsor access token invalidated (Instagram password/session changed) -> Omar must reconnect Instagram in Windsor; 6months_03 in instagram_pending (retry first next run, before new short). YouTube: uploaded oldest pending thar_02 (IO_j-D-oHEg). TikTok 6months_03 held (other pipeline already at 6months الحلقة 3); tiktok_hold now 7. Frame cover. Next rotation 17 = fasliya."
+  },
+  {
+   "run": "2026-12-24T21:13Z",
+   "result": "Nothing new posted. Retry instagram_pending 6months_03 FAILED again: Windsor Instagram token still invalidated (password/session change) - Omar must reconnect Instagram in Windsor. YouTube not tried: daily limit already used today by thar_02 (20:03Z, same Pacific day). TikTok hold unchanged (waiting for Omar). fasliya_03 (ep1 part3, 244.1-365.5s) NOT cut to avoid piling up a backlog no platform can take; rotation_next stays 17 = fasliya."
   }
  ],
  "rights": {

@@ -1,5 +1,5 @@
 {
- "rotation_next": 16,
+ "rotation_next": 17,
  "series": {
   "sheikh": {
    "next_ep_idx": 0,
@@ -60,8 +60,8 @@
   },
   "6months": {
    "next_ep_idx": 0,
-   "next_part_idx": 2,
-   "short_no": 3,
+   "next_part_idx": 3,
+   "short_no": 4,
    "cuts": {
     "20261022 - yQgaBSVCwWw": [
      0,
@@ -89,13 +89,13 @@
   }
  },
  "youtube_pending": [
-  "thar_02",
   "6months_02",
   "fasliya_02",
   "sheikh_03",
   "qasr_03",
   "wasi_03",
-  "thar_03"
+  "thar_03",
+  "6months_03"
  ],
  "tiktok_pending": [],
  "log": [
@@ -195,7 +195,7 @@
    "instagram": "posted 2026-12-17 20:20Z (Windsor call timed out; history shows succeeded, no media id)",
    "posted": "2026-12-17T21:20+01:00",
    "tiktok": "https://www.tiktok.com/@ai._erraghib/video/7720370739374755085",
-   "youtube": "pending (daily limit used by 6months_01 today)",
+   "youtube": "IO_j-D-oHEg (2026-12-24)",
    "cover": "frame (ChatGPT skipped: Downloads folder not connected)"
   },
   {
@@ -263,6 +263,21 @@
    "youtube": "pending (daily limit used by wasi_02 today)",
    "cover": "frame (Chrome unreachable, no ChatGPT cover)",
    "hook": "نار العناد بيناتهم.. منو راح ينكسر أول؟"
+  },
+  {
+   "file": "6months_03",
+   "series": "6months",
+   "short_no": 3,
+   "instagram": "FAILED: Windsor Instagram token invalidated (password/session change) - reconnect needed, in instagram_pending",
+   "posted": "2026-12-24T20:10Z (clip only)",
+   "tiktok": "held: other pipeline already has زواج لمدة 6 شهور الحلقة 3 on TikTok - ask Omar",
+   "youtube": "pending (daily limit used by thar_02 today)",
+   "cover": "frame (ChatGPT skipped: Downloads folder not connected)",
+   "hook": "گلبه خان الاتفاق.. وهي ما تدري!",
+   "cut": [
+    254.6,
+    381.33
+   ]
   }
  ],
  "run_notes": [
@@ -345,6 +360,10 @@
   {
    "run": "2026-12-22T17:35Z",
    "result": "Posted thar_03 (عروس الثار ep1 part3, 235.32-361.71s) to Instagram (18127802629946900, AI label). YouTube: uploaded oldest pending wasi_02 (n_HJ9G6_j5A). Claude in Chrome unreachable: no ChatGPT cover (frame used), TikTok thar_03 added to tiktok_hold (other pipeline already at thar الحلقة 4). youtube_pending=[\"thar_02\", \"6months_02\", \"fasliya_02\", \"sheikh_03\", \"qasr_03\", \"wasi_03\", \"thar_03\"]. tiktok_hold now 6 items, waiting for Omar. Next rotation 16 = 6months."
+  },
+  {
+   "run": "2026-12-24T20:10Z",
+   "result": "Cut 6months_03 (زواج لمدة 6 شهور ep1 part3, 254.6-381.33s) and pushed clip. Instagram FAILED: Windsor access token invalidated (Instagram password/session changed) -> Omar must reconnect Instagram in Windsor; 6months_03 in instagram_pending (retry first next run, before new short). YouTube: uploaded oldest pending thar_02 (IO_j-D-oHEg). TikTok 6months_03 held (other pipeline already at 6months الحلقة 3); tiktok_hold now 7. Frame cover. Next rotation 17 = fasliya."
   }
  ],
  "rights": {
@@ -356,6 +375,10 @@
   "sheikh_03",
   "qasr_03",
   "wasi_03",
-  "thar_03"
+  "thar_03",
+  "6months_03"
+ ],
+ "instagram_pending": [
+  "6months_03"
  ]
 }

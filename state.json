@@ -371,6 +371,10 @@
   {
    "run": "2026-12-25T19:10Z",
    "result": "Nothing new posted. Retry instagram_pending 6months_03 FAILED again: Windsor Instagram token still invalidated (password/session change) - Omar must reconnect Instagram in Windsor. YouTube: uploaded oldest pending 6months_02 (D2irrRd6068). TikTok hold unchanged (waiting for Omar). fasliya_03 NOT cut (no platform can take it: Instagram down, TikTok held, YT daily slot used); rotation_next stays 17 = fasliya. youtube_pending=[\"fasliya_02\", \"sheikh_03\", \"qasr_03\", \"wasi_03\", \"thar_03\", \"6months_03\"]"
+  },
+  {
+   "run": "2026-12-25T21:13Z",
+   "result": "Nothing new posted. Retry instagram_pending 6months_03 FAILED again: Windsor Instagram token still invalidated (password/session change) - Omar must reconnect Instagram in Windsor. YouTube not tried: daily limit already used today by 6months_02 (19:10Z, same Pacific day). TikTok hold unchanged (waiting for Omar). fasliya_03 NOT cut; rotation_next stays 17 = fasliya."
   }
  ],
  "rights": {

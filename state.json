@@ -89,7 +89,6 @@
   }
  },
  "youtube_pending": [
-  "6months_02",
   "fasliya_02",
   "sheikh_03",
   "qasr_03",
@@ -205,7 +204,7 @@
    "instagram": "18405991060207818",
    "posted": "2026-12-19T16:45Z",
    "tiktok": "held: TikTok already has 'زواج لمدة 6 شهور الحلقة 2' (18 déc 20:30, not from this pipeline) - ask Omar",
-   "youtube": "pending (daily limit used by fasliya_01)",
+   "youtube": "D2irrRd6068 (2026-12-25)",
    "cover": "frame (Chrome unreachable, no ChatGPT cover)",
    "hook": "اتفاق ست شهور.. والغيرة بدت تحرگ گلبه!"
   },
@@ -368,6 +367,10 @@
   {
    "run": "2026-12-24T21:13Z",
    "result": "Nothing new posted. Retry instagram_pending 6months_03 FAILED again: Windsor Instagram token still invalidated (password/session change) - Omar must reconnect Instagram in Windsor. YouTube not tried: daily limit already used today by thar_02 (20:03Z, same Pacific day). TikTok hold unchanged (waiting for Omar). fasliya_03 (ep1 part3, 244.1-365.5s) NOT cut to avoid piling up a backlog no platform can take; rotation_next stays 17 = fasliya."
+  },
+  {
+   "run": "2026-12-25T19:10Z",
+   "result": "Nothing new posted. Retry instagram_pending 6months_03 FAILED again: Windsor Instagram token still invalidated (password/session change) - Omar must reconnect Instagram in Windsor. YouTube: uploaded oldest pending 6months_02 (D2irrRd6068). TikTok hold unchanged (waiting for Omar). fasliya_03 NOT cut (no platform can take it: Instagram down, TikTok held, YT daily slot used); rotation_next stays 17 = fasliya. youtube_pending=[\"fasliya_02\", \"sheikh_03\", \"qasr_03\", \"wasi_03\", \"thar_03\", \"6months_03\"]"
   }
  ],
  "rights": {
